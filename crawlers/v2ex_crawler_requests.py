@@ -17,10 +17,7 @@ import requests
 from bs4 import BeautifulSoup
 
 # Windows 终端 UTF-8 编码支持
-if sys.platform == "win32":
-    import io
-    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
-    sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding="utf-8")
+
 
 
 @dataclass
